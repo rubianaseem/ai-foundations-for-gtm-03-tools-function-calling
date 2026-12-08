@@ -1,0 +1,2 @@
+# Lesson 3 uses only the Python standard library (3.10+). Nothing to install.
+# For the optional real Claude step: pip install -r requirements-optional.txt
