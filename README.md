@@ -93,13 +93,13 @@ Read-only by design. Requests to change, send or export are refused and logged t
 1. [What a language model actually does](https://github.com/rubianaseem/ai-foundations-for-gtm-01-what-an-llm-does)
 2. [Prompts and structured output](https://github.com/rubianaseem/ai-foundations-for-gtm-02-prompts-structured-output)
 3. Tools and function calling (read-only CRM lookup) (this lesson)
-4. Embeddings and retrieval (coming next)
+4. [Embeddings and retrieval](https://github.com/rubianaseem/ai-foundations-for-gtm-04-embeddings-retrieval)
 5. Agents and loops (coming soon)
 6. Evals for beginners (coming soon)
 7. Guardrails and human approval (coming soon)
 8. MCP for GTM (coming soon)
 
-Previous: [lesson 2](https://github.com/rubianaseem/ai-foundations-for-gtm-02-prompts-structured-output). Next: lesson 4, Embeddings and retrieval (coming next). Series index: [lesson 1 README](https://github.com/rubianaseem/ai-foundations-for-gtm-01-what-an-llm-does#series-index).
+Previous: [lesson 2](https://github.com/rubianaseem/ai-foundations-for-gtm-02-prompts-structured-output). Next: [lesson 4, Embeddings and retrieval](https://github.com/rubianaseem/ai-foundations-for-gtm-04-embeddings-retrieval). Series index: [lesson 1 README](https://github.com/rubianaseem/ai-foundations-for-gtm-01-what-an-llm-does#series-index).
 
 ## More
 
