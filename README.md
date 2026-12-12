@@ -94,7 +94,7 @@ Read-only by design. Requests to change, send or export are refused and logged t
 2. [Prompts and structured output](https://github.com/rubianaseem/ai-foundations-for-gtm-02-prompts-structured-output)
 3. Tools and function calling (read-only CRM lookup) (this lesson)
 4. [Embeddings and retrieval](https://github.com/rubianaseem/ai-foundations-for-gtm-04-embeddings-retrieval)
-5. Agents and loops (coming soon)
+5. [Agents and loops](https://github.com/rubianaseem/ai-foundations-for-gtm-05-agents-loops)
 6. Evals for beginners (coming soon)
 7. Guardrails and human approval (coming soon)
 8. MCP for GTM (coming soon)
