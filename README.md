@@ -1,3 +1,5 @@
+This project now lives in [ai-foundations-for-gtm](https://github.com/rubianaseem/ai-foundations-for-gtm/tree/main/03-tools-function-calling). This repository is archived and kept for history.
+
 # AI Foundations for GTM, Lesson 3: Tools and Function Calling
 
 **Let a model look up a CRM record safely: read-only tools, arguments checked by your code, honest answers on duplicates, and CRM notes treated as data. About five minutes, no API key.**
